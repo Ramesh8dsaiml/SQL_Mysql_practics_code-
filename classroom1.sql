@@ -12,7 +12,7 @@ insert into  student values (2, "Ajeet",22);
 insert into student values (3 ,"aman" ,23);
 insert into  student values (4, "tiwari",24);
 insert into student values (5 ,"khushi" ,25);
-insert into  student values (6, "tirphati ki chut 2 kg ke hisab se  ",26);
+insert into  student values (6, "tirphati  ",26);
 
 
 select * from student ;
