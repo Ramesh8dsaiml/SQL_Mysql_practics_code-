@@ -1,5 +1,21 @@
 # SQL_Mysql_practics_code-
 complete sql_mysql ................... start 
+Day1:
+basic concepts->
+1 practics  tha basics commnnds.
+2 table related all basics  concepts .
+3 lke create a database 
+4 create a tables 
+5 what is data types 
+6 types of sql commnds .
+7 keys 
+8 constraints
+9 clause 
+10  operaators .
+11 aggregate functions ...
+12  grop by queries .
+13  having by 
+14 table relaed queries like update , delete   and many more  concepts .........
 
 Day2 :
 table related queries;
