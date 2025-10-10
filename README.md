@@ -36,3 +36,8 @@ Practice Questions:
 13️⃣ Employees with salary between 60,000 and 80,000
 14️⃣ Department-wise employees earning more than 80,000
 15️⃣ Departments sorted by average salary descending
+
+Day3:
+Cascading FK :
+all types  with practics examples.
+
